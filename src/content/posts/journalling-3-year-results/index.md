@@ -1,10 +1,10 @@
 ---
 title: I journalled every day for 3 years
-published: 2026-11-24
+published: 2026-11-30
 description: Here is what I learned
 category: Experiments
-# image: cover.png # add later
-draft: true
+image: cover.jpeg
+draft: false
 ---
 
 # Why? 
@@ -43,7 +43,7 @@ Hunger are pure emotions. They are the purest form of feelings that linger in
 men. It can be destruction, despair or love. Each god in Fear and Hunger is a
 manifestation of a pure emotion. This whole concept really clicks with me.
 
-// Image of the sigils
+![Sigils](./sigils.jpeg)
 
 This was a fun way of summarizing how I was feeling in a particular day. Kind of
 an abstract mood tracker.
@@ -68,7 +68,8 @@ started to feel the same but then I read a quote. Probably on twitter.
 is every year feels the same"**
 
 ngl this goes really hard. After completing two diaries, I could literally see
-how far I have come.
+how far I have come each year. How different two consecutive years were while
+two consecutive days were not so much.
 
 A big blocker while journalling was privacy. Should I write whatever is in my
 mind or put on an act? If I lied here, what is the point of journalling at all?
