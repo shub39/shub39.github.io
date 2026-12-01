@@ -77,6 +77,37 @@ So I try to be as authentic as I can. If someone reads it then that is fine.
 They get to know what I really think and I do not think that's an indefensible
 position for me.
 
+Being a perfectionist, I need the right time to start something, If I started
+this like in july, then I'm pretty sure I would have given up in days. The first
+few months were kind of a drag. But for this project, I was weirdly consistent
+about it.
+
+# Results
+
+:::note[Stats]
+I have written for about **1,055** days at the moment I'm writing this post. I
+have missed at most 20 days due to unforseen circustances, On those days I used
+the notes app to keep a gist and pen that down later. I have genuinely forgotten
+maybe twice, All made up for the next day.
+:::
+
+This was definitely a good habit I made. Some of the positives from this
+experiment:
+- I had self esteem issues before, I would often underestimate myself and
+  allowed myself to be pushed around by others. Now, **I clearly know what I am
+  capable of and what I have done.**
+- **I do not need reasons to get out of bed every morning.** I always have
+  something to do for the day, Some project, Learning something new, etc.
+- **My sleep schedule is much better now.** I do not keep my phone in my bed,
+  instead I write a page in the journal and it's enough to make me sleepy.
+- **I am more aware of my shortcomings.** Writing down a conflict in detail and
+  thinking about it from a different perspective really helps in realizing when
+  I am in the wrong.
+- **My memories are better now.** I seem to remember the events in the past
+  three years very clearly. before that, not so much.
+- **Fully completing a volume is very satisfying.** Ofc, after a year It's hard
+  to believe I wrote an entire volume lol.
+
 # Things I would change
 
 - I wanna continue writing a journal for each year. One thing I wanna change in
@@ -88,4 +119,11 @@ position for me.
   that.
 - **I would read my previous entries more.** Currently, I only take a glance at
   them and cringe. I have changed so much in these 3 years and I find my
-  previous entries very childish. I need to learn to accept it
+  previous entries very childish. I need to learn to accept it.
+- **Get Better Dialries.** I have only used cheap ones from amazon.
+  Unfortunately, I have already bought another cheap one for 2027. I need to
+  invest in better diaries, These cheap ones end up expanding like 10% to the
+  end of the year. And the binding barely holds together. Also, Saturday and
+  Sunday are grouped together in the same page? That saves these companies like
+  53 pages lol. I think better journals exist which do not have this problem, or
+  maybe I should use good A5 notebooks instead of diaries.
