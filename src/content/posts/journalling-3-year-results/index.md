@@ -1,5 +1,5 @@
 ---
-title: I journalled every day for 3 years
+title: I journaled every day for 3 years
 published: 2026-11-30
 description: Here is what I learned
 category: Experiments

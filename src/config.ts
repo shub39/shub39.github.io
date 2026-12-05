@@ -11,7 +11,7 @@ import { LinkPreset } from "./types/config";
 
 export const siteConfig: SiteConfig = {
   title: "shub39",
-  subtitle: "Guest House",
+  subtitle: "Mobile Dev and Linux Nerd",
   lang: "en",
   themeColor: {
     hue: 39,
@@ -59,6 +59,11 @@ export const profileConfig: ProfileConfig = {
       name: "GitHub",
       icon: "fa6-brands:github",
       url: "https://github.com/shub39",
+    },
+    {
+      name: "Email",
+      icon: "fa6-solid:envelope",
+      url: "mailto:cptnshubham39@gmail.com",
     },
     {
       name: "Playstore",
@@ -194,34 +199,34 @@ export const experienceConfig: ExperienceConfig = {
   title: "Experience",
   experiences: [
     {
-      timeRange: "Oct 2026 — Present",
+      timeRange: "Aug 2026 — Present",
       jobType: "Software Engineer Intern",
       title: "Regain App",
       location: "On-site (Bangalore) and Remote",
       url: "https://regainapp.ai/",
       description: `
       Implemented the Regain iOS Study Planner feature. Added Siri Integration in Regain iOS. Built and shipped the Childlock
-      Android and iOS Apps to the Playstore and the Appstore 
+      Android and iOS Apps to the Playstore and the Appstore
       `,
       tags: ["iOS Development", "Android Development", "Agentic Development"],
     },
     {
       timeRange: "Oct 2025 - Oct 2026",
-      jobType: "Core Member",
-      title: "Android Lead",
+      jobType: "Android Lead",
+      title: "GDG Bcrec",
       url: "https://www.linkedin.com/company/gdsc-bcrec/home/",
       description: `
       Served as a core member of my college's GDG Chapter. Organized and managed events and Hosted a session on building UIs with
       Jetpack Compose for freshers
       `,
-      tags: ["Event Organizing", "Public Presentation"]
+      tags: ["Event Organizing", "Public Presentation"],
     },
     {
       timeRange: "Aug 2025 - Nov 2025",
       jobType: "Android Dev Intern",
       title: "QM Solutions",
-      tags: ["Android Development", "Kotlin", "Kotlin Multiplatform"]
-    }
+      tags: ["Android Development", "Kotlin", "Kotlin Multiplatform"],
+    },
   ],
 };
 
