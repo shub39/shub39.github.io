@@ -1,4 +1,5 @@
 import type {
+  ExperienceConfig,
   ExpressiveCodeConfig,
   LicenseConfig,
   NavBarConfig,
@@ -185,22 +186,42 @@ export const projectsConfig: ProjectsConfig = {
         },
       ],
     },
+  ],
+};
+
+export const experienceConfig: ExperienceConfig = {
+  enable: true,
+  title: "Experience",
+  experiences: [
     {
-      name: "AttendPi",
-      description:
-        "A biometric attendance system running on a Raspberry Pi, written in Rust.",
-      image:
-        "https://raw.githubusercontent.com/shub39/attendpi/refs/heads/master/pics/2.jpg",
-      icon: "fa6-brands:rust",
-      tags: ["Rust", "IoT", "Raspberry Pi"],
-      links: [
-        {
-          name: "GitHub",
-          url: "https://github.com/shub39/attendpi",
-          icon: "fa6-brands:github",
-        },
-      ],
+      timeRange: "Oct 2026 — Present",
+      jobType: "Software Engineer Intern",
+      title: "Regain App",
+      location: "On-site (Bangalore) and Remote",
+      url: "https://regainapp.ai/",
+      description: `
+      Implemented the Regain iOS Study Planner feature. Added Siri Integration in Regain iOS. Built and shipped the Childlock
+      Android and iOS Apps to the Playstore and the Appstore 
+      `,
+      tags: ["iOS Development", "Android Development", "Agentic Development"],
     },
+    {
+      timeRange: "Oct 2025 - Oct 2026",
+      jobType: "Core Member",
+      title: "Android Lead",
+      url: "https://www.linkedin.com/company/gdsc-bcrec/home/",
+      description: `
+      Served as a core member of my college's GDG Chapter. Organized and managed events and Hosted a session on building UIs with
+      Jetpack Compose for freshers
+      `,
+      tags: ["Event Organizing", "Public Presentation"]
+    },
+    {
+      timeRange: "Aug 2025 - Nov 2025",
+      jobType: "Android Dev Intern",
+      title: "QM Solutions",
+      tags: ["Android Development", "Kotlin", "Kotlin Multiplatform"]
+    }
   ],
 };
 
@@ -211,7 +232,5 @@ export const licenseConfig: LicenseConfig = {
 };
 
 export const expressiveCodeConfig: ExpressiveCodeConfig = {
-  // Note: Some styles (such as background color) are being overridden, see the astro.config.mjs file.
-  // Please select a dark theme, as this blog theme currently only supports dark background color
   theme: "github-dark",
 };

@@ -98,6 +98,22 @@ export type ProjectsConfig = {
 	projects: ProjectConfig[];
 };
 
+export type ExperienceItem = {
+	timeRange: string;
+	jobType?: string;
+	title: string;
+	description?: string;
+	location?: string;
+	url?: string;
+	tags?: string[];
+};
+
+export type ExperienceConfig = {
+	enable: boolean;
+	title?: string;
+	experiences: ExperienceItem[];
+};
+
 export type LIGHT_DARK_MODE =
 	| typeof LIGHT_MODE
 	| typeof DARK_MODE

@@ -1,0 +1,83 @@
+---
+import { Icon } from "astro-icon/components";
+import { experienceConfig } from "../../config";
+
+const config = experienceConfig;
+const experiences = config.experiences ?? [];
+const hasExperience = config.enable && experiences.length > 0;
+---
+
+{hasExperience && (
+    <div class="card-base px-6 md:px-9 py-6 md:py-7">
+        <div class="flex items-center gap-2.5 mb-5">
+            <Icon name="material-symbols:business-center-outline" class="text-[var(--primary)] text-[1.75rem]"></Icon>
+            <h2 class="text-2xl font-bold text-90">{config.title}</h2>
+        </div>
+        <div class="flex flex-col">
+            {experiences.map((item, index) => {
+                const isFirst = index === 0;
+                const isLast = index === experiences.length - 1;
+
+                return (
+                    <div class="flex flex-col md:flex-row">
+                        <!-- time range -->
+                        <div class="md:w-[20%] md:shrink-0 md:pr-5 md:text-right mb-1 md:mb-0">
+                            <div class="text-xs md:text-sm font-medium uppercase tracking-wider text-50 leading-relaxed">
+                                {item.timeRange}
+                            </div>
+                            {item.location && (
+                                <div class="text-xs text-30 mt-1">{item.location}</div>
+                            )}
+                        </div>
+
+                        <!-- timeline dot and line -->
+                        <div class="hidden md:block relative w-[8%] md:shrink-0">
+                            {!isFirst && (
+                                <div class="absolute left-1/2 -translate-x-1/2 top-0 h-[9px] border-l-2 border-dashed border-[var(--line-color)]"></div>
+                            )}
+                            {!isLast && (
+                                <div class="absolute left-1/2 -translate-x-1/2 top-[9px] bottom-0 border-l-2 border-dashed border-[var(--line-color)]"></div>
+                            )}
+                            <div class="absolute left-1/2 -translate-x-1/2 top-[3px] z-10 h-3 w-3 rounded-full bg-[var(--card-bg)] outline outline-2 outline-[var(--primary)] -outline-offset-2"></div>
+                        </div>
+
+                        <!-- details -->
+                        <div class:list={["md:flex-1 md:min-w-0", { "pb-8": !isLast }]}>
+                            {item.url ? (
+                                <a
+                                    href={item.url}
+                                    target="_blank"
+                                    rel="noopener"
+                                    class="group btn-plain scale-animation flex w-fit items-center !justify-start gap-1.5 rounded-lg -mx-2 px-2 -my-1 py-1 text-lg font-bold text-left active:scale-95"
+                                >
+                                    <span class="text-90 group-hover:text-[var(--primary)] transition">{item.title}</span>
+                                    <Icon
+                                        name="material-symbols:open-in-new"
+                                        class="text-[1rem] text-30 group-hover:text-[var(--primary)] transition"
+                                    ></Icon>
+                                </a>
+                            ) : (
+                                <div class="text-lg font-bold text-90">{item.title}</div>
+                            )}
+                            {item.jobType && (
+                                <div class="font-bold text-base text-75 mt-1">{item.jobType}</div>
+                            )}
+                            {item.description && (
+                                <p class="text-sm text-75 leading-relaxed mt-2">{item.description}</p>
+                            )}
+                            {item.tags && item.tags.length > 0 && (
+                                <div class="flex flex-wrap gap-1.5 mt-3">
+                                    {item.tags.map((tag) => (
+                                        <span class="text-xs px-2 py-0.5 rounded-md bg-[var(--btn-regular-bg)] text-[var(--btn-content)]">
+                                            {tag}
+                                        </span>
+                                    ))}
+                                </div>
+                            )}
+                        </div>
+                    </div>
+                );
+            })}
+        </div>
+    </div>
+)}

@@ -2,6 +2,7 @@
 
 import { getEntry, render } from "astro:content";
 import Markdown from "@components/misc/Markdown.astro";
+import Experience from "@components/widget/Experience.astro";
 import Projects from "@components/widget/Projects.astro";
 import I18nKey from "../i18n/i18nKey";
 import { i18n } from "../i18n/translation";
@@ -24,6 +25,7 @@ const { Content } = await render(aboutPost);
                 </Markdown>
             </div>
         </div>
+        <Experience></Experience>
         <Projects></Projects>
     </div>
 </MainGridLayout>
