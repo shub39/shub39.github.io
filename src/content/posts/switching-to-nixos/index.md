@@ -1,7 +1,7 @@
 ---
 title: Switching to NixOS
 published: 2026-12-11
-description: I migrated every machine I own to a shared declarative config
+description: One flake, 3 machines, one Mac using nix-darwin
 tags: [Linux, NixOS, Dotfiles]
 category: Experiments
 image: home-ss.png
@@ -204,13 +204,16 @@ services.pipewire = {
 ```
 
 And that is all the audio setup I will ever need on any Linux machine. All the
-memes about audio on Linux always being broken end here.
+memes about audio on Linux always being broken end here. This is all the
+pipewire configuration you will ever need and you will never miss someting on a
+new machine
 
 ## Benefits of using Nix
 
 If I change something on one machine, it will be reflected on all machines in
-the config! Git is tightly coupled with flakes; every change is tracked, so you
-can always roll back to a previous config if something breaks.
+the config! after they pull it and rebuild ofc. Git is tightly coupled with
+flakes; every change is tracked, so you can always roll back to a previous
+config if something breaks.
 
 Every time you change something in the config, you need to rebuild NixOS for
 those changes to take effect. Think of it like an immutable distro where the
@@ -243,7 +246,7 @@ effortlessly. This is even simpler than managing printers in Windows!
 The only con of using Nix is probably the disk space you need to allocate to
 Nix, because it stores all the previous rebuilds, so it can get quite bloated.
 I'm using the Hermes agent on Gro-Goroth, and because Hermes binaries are so
-large, the home directory is nearing 60 GB!
+large, the `/nix` directory is nearing 60 GB!
 
 Also, Nix is a bad language; coming from Kotlin, it can sometimes feel very
 unintuitive and ugly. Thankfully, agents understand Nix well, and I can evaluate
