@@ -11,5 +11,5 @@ that just works.
 
 My goal is to build good tech, Tech that is simple and reliable.
 
-Besides building, I love music, games and late night bike rides through empty
-streets
+Besides building, I love writing, music, games and late night bike rides through
+empty streets
