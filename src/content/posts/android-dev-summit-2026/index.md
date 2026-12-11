@@ -3,7 +3,6 @@ title: Android Dev Summit 2026
 published: 2026-11-16
 description: Making a note of the new and exciting things 
 tags: [ Android, Jetpack Compose, Kotlin ]
-category: Summary
 image: cover.png
 draft: false
 ---
