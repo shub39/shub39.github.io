@@ -1,15 +1,17 @@
 ---
 title: Switching to NixOS
-published: 2026-12-08 #update
+published: 2026-12-11
 description: Migrated every machine I own to a shared declarative config
 tags: [Linux, NixOS, Dotfiles]
 category: Experiments
-# image: cover.png # add later
+image: home-ss.png
 draft: true
 ---
 
 I switched to NixOS about a month ago, It was a really fun and exciting journey.
 It felt like I switched from Windows to Linux all over again!
+
+---
 
 # Observation
 
@@ -160,3 +162,96 @@ The Nix Configs start here
 
 The rest of the folders contain [Niri](https://github.com/niri-wm/niri) and
 [Quickshell](https://quickshell.org/) configs.
+
+Configuring Nix is so easy, just take a look at a configuration for git
+
+```nix
+programs.git = {
+  enable = true;
+  config = {
+  user = {
+    name = "Shubham Gorai";
+    email = "cptnshubham39@gmail.com";
+    signingkey = "~/.ssh/id_ed25519.pub";
+  };
+  commit.gpgsign = true;
+  gpg.format = "ssh";
+  };
+};
+```
+And that's it! I will not have to configure git myself on any of my machines
+ever again. Similarly I can configure a ton of hard to configure programs like
+jellyfin, immich, hermes, qbittorrent, slskd, tailscale, etc. I can even
+preinstall web extensions in chrome!!
+
+The system options can also be configured similarly, just look at this
+
+```nix
+services.pulseaudio.enable = false;
+security.rtkit.enable = true;
+
+services.pipewire = {
+  enable = true;
+  alsa.enable = true;
+  alsa.support32Bit = true;
+  pulse.enable = true;
+};
+```
+
+And that is all the audio setup I will ever need on any linux machine, All the
+memes about audio on linux being always broken end here
+
+## Benefits of using Nix
+
+If I change something in one machine, it will be reflected on all machines in
+the config! Git is tightly coupled with flakes, every change is tracked so you
+can always roll back to a previous config if something breaks.
+
+Everytime you change something in the config, you need to rebuild nixos for
+those changes to take effect. Think of it like an immutable distro where the
+only thing mutable is a text file which mutates the OS. Each rebuild is stored
+as a boot option, if you rebuild and something broke, you can rollback to the
+previous rebuild from the boot menu. You can configure how many previous
+rebuilds to store in the system and Nix can auto delete older rebuilds for you.
+
+I like to test new software and bleeding edge stuff, Previously I used to
+install something, test it and forget to delete it. That is not the case on
+NixOS, If you wanna use something temporarily, you can install it only for the
+current shell using the `nix shell` command.
+
+You can also configure your software project folders to have certain packages
+only. e.g. This astro site needs npm to build and test, instead of installing
+npm system wide, I can add a flake to project root and load it automatically
+using direnv, this approach is so clean and nice. I think computers should have
+been like this from the start.
+
+Printer drivers have never been simpler in Nix. I have a canon G series printer
+that has no compatible linux drivers. Only 3rd party drivers in gutenprint. On
+other distros I needed to install and configure cups, solve bugs and detection
+issues, etc. It was an ordeal of hours. In Nix, I can just add the drivers that
+I need and enable printer service. Just like that the printer works
+effortlessly. This is even simpler than managing printers in Windows!
+
+## Disadvantages
+
+The only con of using nix is probably the disk space you need to allocate to
+nix, because it stores all the previous rebuilds it can get quite bloated. Im
+using hermes agent on gro-goroth and becuase hermes binaries are so large, the
+home directory is nearing 60gbs!!
+
+Also, Nix is a bad language, coming from Kotlin, Nix can sometimes feel very
+unintuitive and ugly, thankfully Agents understand Nix well and I can evaluate
+configs without actually rebuilding
+
+---
+
+# Conclusion
+
+Using NixOS makes me feel in control, It makes me feel powerful again lol. With
+just a config I can transform any machine to one of my own machines. I can
+configure system exactly as required. Sylvian was an old sff PC lying around in
+the house which was slowed down to oblivion because of microslop. I made it
+usable again by backing up all documents in a separate partition and installing
+NixOS on it. Now it's a headless server running immich so everyone in my family
+can get rid of google photos while accessing our old media as well. They really
+appreciated it and it feels so good.
