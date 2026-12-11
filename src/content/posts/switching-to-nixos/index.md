@@ -5,7 +5,7 @@ description: Migrated every machine I own to a shared declarative config
 tags: [Linux, NixOS, Dotfiles]
 category: Experiments
 image: home-ss.png
-draft: true
+draft: false
 ---
 
 I switched to NixOS about a month ago, It was a really fun and exciting journey.
